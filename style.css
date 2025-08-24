@@ -1,0 +1,25 @@
+.btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 40px;
+    height: 40px;
+    background: teal;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 1s ease-in-out;
+}
+
+/* markazga harakat */
+.btn.moveCenter {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* o‘lcham kattalashishi */
+.btn.expand {
+    width: 1500px;
+    height: 200px;
+}
